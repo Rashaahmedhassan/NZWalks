@@ -1,0 +1,1286 @@
+2025-09-06 09:16:59.776 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:16:59.959 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:17:00.013 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:24:24.248 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:24:24.434 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:24:24.487 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:34:10.360 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:34:10.567 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:34:10.615 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:36:09.885 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:36:10.062 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:36:10.112 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:39:02.926 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:39:03.077 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:39:03.095 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:39:15.464 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:39:15.608 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:39:15.623 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:40:07.524 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:40:07.680 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:40:07.701 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:40:25.995 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:40:26.205 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:40:26.244 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:42:03.958 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:42:04.105 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:42:04.118 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:47:06.083 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:47:06.238 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:47:06.255 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:47:20.845 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:47:20.987 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:47:21.048 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:47:31.673 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:47:31.761 +02:00 [FTL] Application startup exception
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+2025-09-06 09:47:31.770 +02:00 [ERR] Hosting failed to start
+System.InvalidOperationException: An error occurred when configuring the exception handler middleware. Either the 'ExceptionHandlingPath' or the 'ExceptionHandler' property must be set in 'UseExceptionHandler()'. Alternatively, set one of the aforementioned properties in 'Startup.ConfigureServices' as follows: 'services.AddExceptionHandler(options => { ... });' or configure to generate a 'ProblemDetails' response in 'service.AddProblemDetails()'.
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener, IEnumerable`1 exceptionHandlers, IMeterFactory meterFactory, IProblemDetailsService problemDetailsService)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware..ctor(RequestDelegate next, ILoggerFactory loggerFactory, IOptions`1 options, DiagnosticListener diagnosticListener)
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Reflection.RuntimeConstructorInfo.Invoke(BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.Internal.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.ReflectionMiddlewareBinder.CreateMiddleware(RequestDelegate next)
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.ApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-09-06 09:54:57.030 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:54:57.200 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger - null null
+2025-09-06 09:54:57.307 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 09:54:57.308 +02:00 [INF] Hosting environment: Development
+2025-09-06 09:54:57.308 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 09:54:57.422 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/index.html - null null
+2025-09-06 09:54:57.428 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger - 301 null null 229.4083ms
+2025-09-06 09:54:57.533 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/index.html - 200 null text/html;charset=utf-8 111.5413ms
+2025-09-06 09:54:57.541 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/swagger-ui-bundle.js - null null
+2025-09-06 09:54:57.544 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 09:54:57.544 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/swagger-ui-standalone-preset.js - null null
+2025-09-06 09:54:57.547 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/swagger-ui.css - null null
+2025-09-06 09:54:57.550 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 4.6221ms
+2025-09-06 09:54:57.566 +02:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-09-06 09:54:57.566 +02:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-09-06 09:54:57.569 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/swagger-ui.css - 200 143943 text/css 22.7711ms
+2025-09-06 09:54:57.577 +02:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-09-06 09:54:57.577 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/swagger-ui-standalone-preset.js - 200 339486 text/javascript 32.8006ms
+2025-09-06 09:54:57.580 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/_vs/browserLink - null null
+2025-09-06 09:54:57.611 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/swagger-ui-bundle.js - 200 1096145 text/javascript 69.9002ms
+2025-09-06 09:54:57.696 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/_vs/browserLink - 200 null text/javascript; charset=UTF-8 115.9078ms
+2025-09-06 09:54:57.948 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/v1/swagger.json - null null
+2025-09-06 09:54:57.986 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/swagger/favicon-32x32.png - null null
+2025-09-06 09:54:57.987 +02:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-09-06 09:54:57.988 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/favicon-32x32.png - 200 628 image/png 1.712ms
+2025-09-06 09:54:58.162 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 213.1903ms
+2025-09-06 09:55:10.922 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44345/api/Region - null null
+2025-09-06 09:55:13.763 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 09:55:13.845 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 09:55:14.987 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 09:55:17.264 +02:00 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 09:55:17.346 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 09:55:17.363 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 09:55:17.370 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 3468.9436ms
+2025-09-06 09:55:17.370 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 09:55:17.378 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44345/api/Region - 200 null application/json; charset=utf-8 6455.0866ms
+2025-09-06 09:57:39.344 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 09:57:39.743 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 09:57:39.746 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 09:57:39.998 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 09:57:40.000 +02:00 [INF] Hosting environment: Development
+2025-09-06 09:57:40.001 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 09:57:40.054 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 09:57:40.336 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 285.4717ms
+2025-09-06 09:57:40.344 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 09:57:40.353 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 9.3377ms
+2025-09-06 09:57:40.370 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 09:57:40.413 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.0726ms
+2025-09-06 09:57:40.670 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 09:57:40.862 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 192.1977ms
+2025-09-06 10:00:46.623 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 10:00:47.302 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 10:00:47.305 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 10:00:47.547 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 10:00:47.550 +02:00 [INF] Hosting environment: Development
+2025-09-06 10:00:47.551 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 10:00:48.629 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 10:00:49.006 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 395.0249ms
+2025-09-06 10:00:49.054 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 10:00:49.054 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 10:00:49.071 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 15.7028ms
+2025-09-06 10:00:49.134 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 80.4833ms
+2025-09-06 10:00:49.388 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 10:00:49.639 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 251.3654ms
+2025-09-06 10:02:30.542 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 10:02:31.078 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 10:02:31.081 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 10:02:31.290 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 10:02:31.292 +02:00 [INF] Hosting environment: Development
+2025-09-06 10:02:31.295 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 10:02:31.615 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 10:02:31.967 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 371.0184ms
+2025-09-06 10:02:32.108 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 10:02:32.123 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 15.6412ms
+2025-09-06 10:02:32.190 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 10:02:32.285 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 95.8633ms
+2025-09-06 10:02:32.832 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 10:02:33.162 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 330.6286ms
+2025-09-06 10:03:22.429 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 10:03:22.835 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 10:03:22.837 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 10:03:23.081 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 10:03:23.091 +02:00 [INF] Hosting environment: Development
+2025-09-06 10:03:23.103 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 10:03:23.396 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 10:03:23.742 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 362.2179ms
+2025-09-06 10:03:23.786 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 10:03:23.786 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 10:03:23.802 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 15.947ms
+2025-09-06 10:03:23.864 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 78.5746ms
+2025-09-06 10:03:23.993 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 10:03:24.292 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 298.7287ms
+2025-09-06 10:39:50.907 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 10:39:51.939 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 10:39:51.945 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 10:39:52.645 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 10:39:56.134 +02:00 [INF] Hosting environment: Development
+2025-09-06 10:39:56.136 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 10:39:56.175 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 10:39:57.216 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 1070.4489ms
+2025-09-06 10:39:57.306 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 10:39:57.306 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 10:39:57.738 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 431.8171ms
+2025-09-06 10:39:58.003 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 697.422ms
+2025-09-06 10:39:58.644 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 10:39:59.019 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 375.3261ms
+2025-09-06 10:59:07.707 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 10:59:07.950 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 10:59:07.952 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 10:59:08.074 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 10:59:08.077 +02:00 [INF] Hosting environment: Development
+2025-09-06 10:59:08.078 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 10:59:08.668 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 10:59:08.936 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 271.0522ms
+2025-09-06 10:59:08.995 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 10:59:08.995 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 10:59:09.029 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 33.5474ms
+2025-09-06 10:59:09.076 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.2949ms
+2025-09-06 10:59:09.274 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 10:59:09.531 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 257.1901ms
+2025-09-06 11:01:56.500 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:01:58.736 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:01:58.773 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:01:59.522 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:02:02.721 +02:00 [INF] Executed DbCommand (71ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:02:02.831 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:02:02.866 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:02:02.878 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 4097.0792ms
+2025-09-06 11:02:02.880 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:02:02.892 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 6392.4905ms
+2025-09-06 11:04:36.435 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:04:36.707 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:04:36.710 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:04:36.851 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:04:36.877 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:04:36.879 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:04:36.880 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:04:37.077 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 228.4511ms
+2025-09-06 11:04:37.253 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:04:37.262 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 7.9838ms
+2025-09-06 11:04:37.302 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:04:37.395 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 93.7389ms
+2025-09-06 11:04:37.630 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:04:37.680 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:04:37.699 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:04:37.719 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:04:37.923 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 223.9529ms
+2025-09-06 11:04:38.047 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:04:39.645 +02:00 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:04:39.737 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:04:39.772 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:04:39.786 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2059.2327ms
+2025-09-06 11:04:39.788 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:04:39.800 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2170.0529ms
+2025-09-06 11:42:23.149 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:42:25.239 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:42:25.241 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:42:25.448 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:42:25.450 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:42:25.451 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:42:26.264 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:42:26.732 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 496.0292ms
+2025-09-06 11:42:26.882 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:42:26.885 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:42:27.130 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 247.491ms
+2025-09-06 11:42:27.551 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 666.9893ms
+2025-09-06 11:42:27.638 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:42:28.147 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 509.2799ms
+2025-09-06 11:42:31.572 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:42:31.695 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:42:31.737 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:42:32.181 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:42:34.352 +02:00 [INF] Executed DbCommand (87ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:42:34.480 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:42:34.526 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:42:34.551 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2804.2898ms
+2025-09-06 11:42:34.553 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:42:34.569 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2998.2277ms
+2025-09-06 11:45:52.290 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:45:52.522 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:45:52.524 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:45:52.686 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:45:52.689 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:45:52.690 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:45:53.014 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:45:53.255 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 243.7133ms
+2025-09-06 11:45:53.323 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:45:53.323 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:45:53.337 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 13.5881ms
+2025-09-06 11:45:53.390 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 67.1514ms
+2025-09-06 11:45:53.542 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:45:53.826 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 283.154ms
+2025-09-06 11:45:57.647 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:45:57.692 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:45:57.728 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:45:58.007 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:45:59.551 +02:00 [INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:45:59.655 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:45:59.689 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:45:59.701 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 1967.2674ms
+2025-09-06 11:45:59.704 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:45:59.713 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2066.715ms
+2025-09-06 11:48:06.076 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:48:06.084 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:48:06.086 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:48:06.091 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:48:06.128 +02:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:48:06.132 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:48:06.136 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:48:06.138 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 49.0736ms
+2025-09-06 11:48:06.140 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:48:06.141 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 65.8104ms
+2025-09-06 11:49:07.985 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:49:08.230 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:49:08.234 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:49:08.384 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:49:08.405 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:49:08.407 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:49:08.408 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:49:08.627 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 245.1507ms
+2025-09-06 11:49:08.699 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:49:08.699 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:49:08.707 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 7.5637ms
+2025-09-06 11:49:08.743 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.7717ms
+2025-09-06 11:49:08.999 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:49:09.249 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 249.3604ms
+2025-09-06 11:49:09.252 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:49:09.299 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:49:09.338 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:49:09.680 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:49:11.445 +02:00 [INF] Executed DbCommand (55ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:49:11.558 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:49:11.596 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:49:11.613 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2267.1086ms
+2025-09-06 11:49:11.616 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:49:11.628 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2376.7765ms
+2025-09-06 11:49:31.470 +02:00 [INF] Request starting HTTP/1.1 POST https://localhost:7063/api/Region - application/json; charset=utf-8 63
+2025-09-06 11:49:31.477 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:49:31.494 +02:00 [INF] Route matched with {action = "Create", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(NZwalks.api.Models.DTO.AddRegionRequestDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:49:31.541 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-09-06 11:49:31.575 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Create (NZwalks.api) in 78.0484ms
+2025-09-06 11:49:31.577 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:49:31.579 +02:00 [INF] Request finished HTTP/1.1 POST https://localhost:7063/api/Region - 400 null application/problem+json; charset=utf-8 109.3906ms
+2025-09-06 11:57:39.588 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:57:39.838 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:57:39.841 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:57:39.962 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:57:39.964 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:57:39.964 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:57:40.370 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:57:40.609 +02:00 [INF] Request starting HTTP/1.1 POST https://localhost:7063/api/Region - application/json; charset=utf-8 63
+2025-09-06 11:57:40.610 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 242.1792ms
+2025-09-06 11:57:40.655 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:57:40.663 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:57:40.666 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 11.0279ms
+2025-09-06 11:57:40.670 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:57:40.711 +02:00 [INF] Route matched with {action = "Create", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(NZwalks.api.Models.DTO.AddRegionRequestDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:57:40.718 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.663ms
+2025-09-06 11:57:40.905 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:57:41.107 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-09-06 11:57:41.134 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 229.4777ms
+2025-09-06 11:57:41.151 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Create (NZwalks.api) in 424.7736ms
+2025-09-06 11:57:41.153 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:57:41.156 +02:00 [INF] Request finished HTTP/1.1 POST https://localhost:7063/api/Region - 400 null application/problem+json; charset=utf-8 547.4815ms
+2025-09-06 11:57:52.459 +02:00 [INF] Request starting HTTP/1.1 POST https://localhost:7063/api/Region - application/json; charset=utf-8 63
+2025-09-06 11:57:52.467 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:57:52.468 +02:00 [INF] Route matched with {action = "Create", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(NZwalks.api.Models.DTO.AddRegionRequestDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:57:52.485 +02:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-09-06 11:57:52.488 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Create (NZwalks.api) in 16.356ms
+2025-09-06 11:57:52.490 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:57:52.491 +02:00 [INF] Request finished HTTP/1.1 POST https://localhost:7063/api/Region - 400 null application/problem+json; charset=utf-8 32.656ms
+2025-09-06 11:58:09.128 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:58:09.380 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:58:09.383 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:58:09.500 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:58:09.502 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:58:09.502 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:58:55.377 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 11:58:55.668 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 11:58:55.684 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 11:58:55.883 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 11:58:55.884 +02:00 [INF] Hosting environment: Development
+2025-09-06 11:58:55.885 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 11:58:56.263 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 11:58:56.527 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 268.5936ms
+2025-09-06 11:58:56.585 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 11:58:56.587 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 11:58:56.596 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 9.2822ms
+2025-09-06 11:58:56.631 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.4217ms
+2025-09-06 11:58:56.754 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 11:58:56.968 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 214.8219ms
+2025-09-06 11:59:00.654 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:59:00.698 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:59:00.732 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:59:01.027 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:59:02.673 +02:00 [INF] Executed DbCommand (42ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:59:02.771 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:59:02.803 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:59:02.823 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2082.7796ms
+2025-09-06 11:59:02.826 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:59:02.839 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2183.9122ms
+2025-09-06 11:59:20.103 +02:00 [INF] Request starting HTTP/1.1 POST https://localhost:7063/api/Region - application/json; charset=utf-8 61
+2025-09-06 11:59:20.110 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:59:20.128 +02:00 [INF] Route matched with {action = "Create", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(NZwalks.api.Models.DTO.AddRegionRequestDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:59:20.544 +02:00 [INF] Executed DbCommand (199ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [regions] ([Id], [Code], [Name], [RegionImageUrl])
+VALUES (@p0, @p1, @p2, @p3);
+2025-09-06 11:59:20.567 +02:00 [INF] Executing CreatedAtActionResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 11:59:20.583 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Create (NZwalks.api) in 451.9494ms
+2025-09-06 11:59:20.585 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Create (NZwalks.api)'
+2025-09-06 11:59:20.587 +02:00 [INF] Request finished HTTP/1.1 POST https://localhost:7063/api/Region - 201 null application/json; charset=utf-8 483.2506ms
+2025-09-06 11:59:20.596 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 11:59:20.600 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:59:20.602 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 11:59:20.607 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 11:59:20.678 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 11:59:20.682 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 11:59:20.688 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 11:59:20.690 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 86.1039ms
+2025-09-06 11:59:20.692 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 11:59:20.694 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 97.5894ms
+2025-09-06 16:39:42.934 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:39:43.164 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:39:43.166 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:39:43.314 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:39:43.317 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:39:43.318 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:39:48.691 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:39:48.936 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 249.2271ms
+2025-09-06 16:39:48.995 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:39:48.995 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:39:49.005 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 10.1529ms
+2025-09-06 16:39:49.093 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 98.888ms
+2025-09-06 16:39:49.283 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:39:49.513 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 229.6778ms
+2025-09-06 16:39:54.823 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:39:54.894 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:39:54.940 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:39:55.319 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:39:57.073 +02:00 [INF] Executed DbCommand (69ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:39:57.186 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:39:57.223 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:39:57.239 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2288.3141ms
+2025-09-06 16:39:57.243 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:39:57.255 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2432.6397ms
+2025-09-06 16:53:22.863 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:53:23.055 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:53:23.058 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:53:23.201 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:53:23.203 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:53:23.207 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:53:23.324 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:53:23.513 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 191.1856ms
+2025-09-06 16:53:23.597 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:53:23.597 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:53:23.607 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 9.8952ms
+2025-09-06 16:53:23.641 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.4657ms
+2025-09-06 16:53:23.793 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:53:23.977 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 183.8675ms
+2025-09-06 16:53:26.104 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:53:26.164 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:53:26.210 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:53:26.470 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:53:28.175 +02:00 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:53:28.257 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:53:28.289 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:53:28.302 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2082.1846ms
+2025-09-06 16:53:28.307 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:53:28.316 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2212.0585ms
+2025-09-06 16:53:30.028 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:53:30.039 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 11.4502ms
+2025-09-06 16:53:30.050 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:55:56.292 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:55:56.310 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 17.6744ms
+2025-09-06 16:55:56.325 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:55:59.332 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:55:59.343 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:55:59.348 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:55:59.360 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:55:59.410 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:55:59.419 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:55:59.427 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:55:59.430 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 72.8102ms
+2025-09-06 16:55:59.433 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:55:59.435 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 103.2121ms
+2025-09-06 16:56:01.699 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:56:01.704 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 4.8859ms
+2025-09-06 16:56:01.711 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:56:16.872 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:56:17.043 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:56:17.045 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:56:17.161 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:56:17.164 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:56:17.165 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:56:17.351 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:56:17.522 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 172.9994ms
+2025-09-06 16:56:17.538 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:56:17.547 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 9.078ms
+2025-09-06 16:56:17.565 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:56:17.603 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.7768ms
+2025-09-06 16:56:17.774 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:56:17.963 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 189.0402ms
+2025-09-06 16:56:20.691 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:56:20.721 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:56:20.743 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:56:20.901 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:56:21.845 +02:00 [INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:56:21.918 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:56:21.939 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:56:21.954 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 1197.3481ms
+2025-09-06 16:56:21.959 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:56:21.974 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 1283.3086ms
+2025-09-06 16:56:24.482 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:56:24.492 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 9.6853ms
+2025-09-06 16:56:24.500 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:57:22.994 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:57:23.190 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:57:23.193 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:57:23.312 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:57:23.315 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:57:23.316 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:57:23.393 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:57:23.496 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 105.833ms
+2025-09-06 16:57:23.508 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:57:23.660 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:57:23.857 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 196.7227ms
+2025-09-06 16:57:23.895 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:57:23.895 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:57:23.905 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 9.7856ms
+2025-09-06 16:57:23.960 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.253ms
+2025-09-06 16:57:24.118 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:57:24.301 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 183.6628ms
+2025-09-06 16:57:31.410 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:57:31.421 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 10.5957ms
+2025-09-06 16:57:31.429 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:58:09.269 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:58:09.442 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:58:09.445 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:58:09.561 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:58:09.564 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:58:09.567 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:58:09.590 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:58:09.799 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 209.9794ms
+2025-09-06 16:58:09.840 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:58:09.849 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:58:09.855 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 14.7127ms
+2025-09-06 16:58:09.892 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.1169ms
+2025-09-06 16:58:10.044 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:58:10.212 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 168.2238ms
+2025-09-06 16:58:10.286 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:58:10.326 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 39.2179ms
+2025-09-06 16:58:10.331 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:58:30.667 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:58:30.877 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:58:30.880 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:58:31.039 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:58:31.043 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:58:31.045 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:58:31.587 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:58:31.803 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 217.1087ms
+2025-09-06 16:58:31.810 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:58:31.823 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 12.2659ms
+2025-09-06 16:58:31.847 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:58:31.877 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.4803ms
+2025-09-06 16:58:32.037 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:58:32.211 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 173.5258ms
+2025-09-06 16:58:35.043 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:58:35.089 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:58:35.123 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:58:35.328 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:58:36.793 +02:00 [INF] Executed DbCommand (56ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:58:36.920 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:58:36.958 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:58:36.973 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 1839.0686ms
+2025-09-06 16:58:36.979 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:58:36.998 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 1954.6675ms
+2025-09-06 16:58:38.361 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:58:38.371 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 9.6708ms
+2025-09-06 16:58:38.380 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:59:38.978 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:59:38.989 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a - 404 0 null 11.0912ms
+2025-09-06 16:59:38.998 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7063/api/Region07da4947-99d0-4857-b890-08dded2c0c9a, Response status code: 404
+2025-09-06 16:59:49.903 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 16:59:50.073 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 16:59:50.076 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 16:59:50.197 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 16:59:50.199 +02:00 [INF] Hosting environment: Development
+2025-09-06 16:59:50.201 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 16:59:50.377 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 16:59:50.537 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 162.2166ms
+2025-09-06 16:59:50.586 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 16:59:50.586 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 16:59:50.599 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 13.2032ms
+2025-09-06 16:59:50.626 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.9734ms
+2025-09-06 16:59:50.714 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 16:59:50.938 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 224.3213ms
+2025-09-06 16:59:53.041 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 16:59:53.066 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:59:53.089 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:59:53.242 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 16:59:54.306 +02:00 [INF] Executed DbCommand (46ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 16:59:54.383 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"tst.jpj"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"Nelson","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 16:59:54.413 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 16:59:54.428 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 1332.5708ms
+2025-09-06 16:59:54.432 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 16:59:54.443 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 1401.2051ms
+2025-09-06 16:59:55.815 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 16:59:55.826 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 16:59:55.845 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 16:59:56.093 +02:00 [INF] Executed DbCommand (38ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 16:59:56.102 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 16:59:56.108 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 256.4576ms
+2025-09-06 16:59:56.110 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 16:59:56.114 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 299.6181ms
+2025-09-06 17:00:07.128 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:00:07.137 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:07.141 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:07.260 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:07.270 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:07.276 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 132.5921ms
+2025-09-06 17:00:07.280 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:07.283 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 154.4973ms
+2025-09-06 17:00:44.404 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 17:00:44.571 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 17:00:44.574 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 17:00:44.705 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 17:00:44.707 +02:00 [INF] Hosting environment: Development
+2025-09-06 17:00:44.708 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 17:00:44.731 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 17:00:44.939 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 210.6252ms
+2025-09-06 17:00:44.946 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 17:00:44.946 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 17:00:44.962 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 15.6755ms
+2025-09-06 17:00:45.000 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.3747ms
+2025-09-06 17:00:45.144 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 17:00:45.341 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 196.4297ms
+2025-09-06 17:00:45.451 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:00:45.494 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:45.527 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:47.340 +02:00 [INF] Executed DbCommand (62ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:47.491 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:47.512 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 1975.5849ms
+2025-09-06 17:00:47.517 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:47.531 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 2079.6112ms
+2025-09-06 17:00:53.731 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - application/json; charset=utf-8 227
+2025-09-06 17:00:53.743 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:53.754 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:53.855 +02:00 [INF] Executed DbCommand (8ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:53.998 +02:00 [INF] Executed DbCommand (16ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [regions] SET [Name] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2025-09-06 17:00:54.021 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:54.025 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 266.9363ms
+2025-09-06 17:00:54.028 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:54.029 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 297.8005ms
+2025-09-06 17:00:54.040 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:00:54.048 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:54.050 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:54.159 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:54.165 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:54.167 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 112.2743ms
+2025-09-06 17:00:54.170 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:54.171 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 130.9268ms
+2025-09-06 17:00:57.693 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - application/json; charset=utf-8 227
+2025-09-06 17:00:57.699 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:57.701 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:57.711 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:57.720 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:57.723 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 18.578ms
+2025-09-06 17:00:57.725 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:57.727 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 33.2062ms
+2025-09-06 17:00:57.734 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:00:57.739 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:57.740 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:57.746 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:57.754 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:57.756 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 13.8183ms
+2025-09-06 17:00:57.758 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:57.759 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 25.5906ms
+2025-09-06 17:00:59.297 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - application/json; charset=utf-8 227
+2025-09-06 17:00:59.304 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:59.306 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:59.313 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:59.321 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:59.322 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 12.9556ms
+2025-09-06 17:00:59.325 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:00:59.326 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 29.4786ms
+2025-09-06 17:00:59.331 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:00:59.337 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:59.339 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:00:59.344 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:00:59.354 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:00:59.358 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 16.9923ms
+2025-09-06 17:00:59.359 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:00:59.362 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 30.1393ms
+2025-09-06 17:01:01.495 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:01:01.501 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:01.503 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:01:01.512 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:01:01.520 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:01:01.524 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 17.5022ms
+2025-09-06 17:01:01.526 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:01.527 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 31.592ms
+2025-09-06 17:01:04.557 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:01:04.562 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:04.564 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:01:04.573 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:01:04.578 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:01:04.580 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 12.7908ms
+2025-09-06 17:01:04.582 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:04.585 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 27.2435ms
+2025-09-06 17:01:05.662 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - null null
+2025-09-06 17:01:05.669 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:05.670 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:01:05.680 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:01:05.687 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:01:05.690 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 15.6986ms
+2025-09-06 17:01:05.692 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:01:05.694 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/906cb139-415a-4bbb-a174-1a1faf9fb1f6 - 200 null application/json; charset=utf-8 32.4169ms
+2025-09-06 17:06:31.660 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:06:31.667 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:31.669 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:31.680 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:31.688 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:31.692 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 17.5355ms
+2025-09-06 17:06:31.694 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:31.696 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 35.7483ms
+2025-09-06 17:06:42.477 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - application/json; charset=utf-8 107
+2025-09-06 17:06:42.482 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:42.484 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:42.495 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:42.512 +02:00 [INF] Executed DbCommand (7ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [regions] SET [RegionImageUrl] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2025-09-06 17:06:42.519 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:42.523 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 34.4719ms
+2025-09-06 17:06:42.526 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:42.528 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 50.7425ms
+2025-09-06 17:06:42.534 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:06:42.541 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:42.542 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:42.548 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:42.556 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:42.558 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 13.0886ms
+2025-09-06 17:06:42.560 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:42.562 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 27.4329ms
+2025-09-06 17:06:44.555 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - application/json; charset=utf-8 107
+2025-09-06 17:06:44.561 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:44.565 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:44.578 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:44.584 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:44.587 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 17.0167ms
+2025-09-06 17:06:44.590 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:44.594 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 38.4642ms
+2025-09-06 17:06:44.601 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:06:44.608 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:44.610 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:44.619 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:44.626 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:44.629 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 15.9612ms
+2025-09-06 17:06:44.630 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:44.632 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 31.2053ms
+2025-09-06 17:06:46.176 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 17:06:46.181 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:06:46.189 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:46.194 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 17:06:46.207 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 17:06:46.216 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"TST","Name":"test again","RegionImageUrl":"test_edit"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"NelsoN","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 17:06:46.233 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 17:06:46.238 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 44.7205ms
+2025-09-06 17:06:46.241 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:06:46.242 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 66.2578ms
+2025-09-06 17:06:51.380 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:06:51.387 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:51.391 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:51.402 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:51.410 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:51.413 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 17.6933ms
+2025-09-06 17:06:51.416 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:51.419 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 38.0922ms
+2025-09-06 17:06:58.942 +02:00 [INF] Request starting HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - application/json; charset=utf-8 107
+2025-09-06 17:06:58.947 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:58.949 +02:00 [INF] Route matched with {action = "Update", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, NZwalks.api.Models.DTO.UpdateRegionRequsetDto) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:58.958 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:58.969 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [regions] SET [Code] = @p0
+OUTPUT 1
+WHERE [Id] = @p1;
+2025-09-06 17:06:58.974 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:58.975 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Update (NZwalks.api) in 20.6144ms
+2025-09-06 17:06:58.977 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Update (NZwalks.api)'
+2025-09-06 17:06:58.981 +02:00 [INF] Request finished HTTP/1.1 PUT https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 38.5873ms
+2025-09-06 17:06:58.990 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:06:58.996 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:58.998 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:06:59.005 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:06:59.010 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:06:59.012 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 10.999ms
+2025-09-06 17:06:59.014 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:06:59.016 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 26.0489ms
+2025-09-06 17:07:00.500 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 17:07:00.504 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:07:00.505 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:07:00.511 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 17:07:00.516 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 17:07:00.524 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"EDI","Name":"test again","RegionImageUrl":"test_edit"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"NelsoN","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 17:07:00.530 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 17:07:00.532 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 21.4674ms
+2025-09-06 17:07:00.535 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:07:00.539 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 38.9924ms
+2025-09-06 17:07:09.510 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 17:07:09.514 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:07:09.516 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:07:09.523 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 17:07:09.527 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 17:07:09.531 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"EDI","Name":"test again","RegionImageUrl":"test_edit"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"NelsoN","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 17:07:09.537 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 17:07:09.539 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 16.0155ms
+2025-09-06 17:07:09.540 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:07:09.541 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 30.9331ms
+2025-09-06 17:07:10.933 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:07:10.940 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:07:10.943 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:07:10.949 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:07:10.956 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:07:10.958 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 12.7055ms
+2025-09-06 17:07:10.961 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:07:10.962 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 29.2337ms
+2025-09-06 17:07:15.119 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:07:15.123 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:07:15.124 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:07:15.136 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:07:15.140 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:07:15.141 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 11.8844ms
+2025-09-06 17:07:15.143 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:07:15.144 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 25.2784ms
+2025-09-06 17:12:58.551 +02:00 [INF] User profile is available. Using 'C:\Users\ALSERAG FOR LAPTOP\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-09-06 17:12:58.719 +02:00 [INF] Now listening on: https://localhost:7063
+2025-09-06 17:12:58.722 +02:00 [INF] Now listening on: http://localhost:5067
+2025-09-06 17:12:58.845 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-06 17:12:58.847 +02:00 [INF] Hosting environment: Development
+2025-09-06 17:12:58.849 +02:00 [INF] Content root path: D:\.net_course\api\Udemy\NZwalks\NZwalks.api
+2025-09-06 17:12:59.462 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/index.html - null null
+2025-09-06 17:12:59.649 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/index.html - 200 null text/html;charset=utf-8 187.6059ms
+2025-09-06 17:12:59.725 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_vs/browserLink - null null
+2025-09-06 17:12:59.725 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - null null
+2025-09-06 17:12:59.741 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_framework/aspnetcore-browser-refresh.js - 200 13758 application/javascript; charset=utf-8 14.7063ms
+2025-09-06 17:12:59.794 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.8634ms
+2025-09-06 17:13:00.119 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - null null
+2025-09-06 17:13:00.455 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7063/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 335.57ms
+2025-09-06 17:13:03.855 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 17:13:03.900 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:13:03.936 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:13:04.225 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 17:13:05.765 +02:00 [INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 17:13:05.900 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"07da4947-99d0-4857-b890-08dded2c0c9a","Code":"EDI","Name":"test again","RegionImageUrl":"test_edit"},{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"NelsoN","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 17:13:05.942 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 17:13:05.963 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 2012.3837ms
+2025-09-06 17:13:05.967 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:13:05.984 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 2128.7697ms
+2025-09-06 17:13:08.138 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:13:08.149 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:13:08.165 +02:00 [INF] Route matched with {action = "GetById", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:13:08.357 +02:00 [INF] Executed DbCommand (26ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:13:08.368 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:13:08.372 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetById (NZwalks.api) in 198.6194ms
+2025-09-06 17:13:08.374 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetById (NZwalks.api)'
+2025-09-06 17:13:08.377 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 238.2286ms
+2025-09-06 17:13:12.952 +02:00 [INF] Request starting HTTP/1.1 DELETE https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - null null
+2025-09-06 17:13:12.960 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.Delete (NZwalks.api)'
+2025-09-06 17:13:12.968 +02:00 [INF] Route matched with {action = "Delete", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:13:13.084 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+WHERE [r].[Id] = @__id_0
+2025-09-06 17:13:13.262 +02:00 [INF] Executed DbCommand (43ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [regions]
+OUTPUT 1
+WHERE [Id] = @p0;
+2025-09-06 17:13:13.286 +02:00 [INF] Executing OkObjectResult, writing value of type 'NZwalks.api.Models.DTO.RegionDTO'.
+2025-09-06 17:13:13.290 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.Delete (NZwalks.api) in 318.6468ms
+2025-09-06 17:13:13.292 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.Delete (NZwalks.api)'
+2025-09-06 17:13:13.293 +02:00 [INF] Request finished HTTP/1.1 DELETE https://localhost:7063/api/Region/07da4947-99d0-4857-b890-08dded2c0c9a - 200 null application/json; charset=utf-8 341.2289ms
+2025-09-06 17:13:13.300 +02:00 [INF] Request starting HTTP/1.1 GET https://localhost:7063/api/Region - null null
+2025-09-06 17:13:13.305 +02:00 [INF] Executing endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:13:13.306 +02:00 [INF] Route matched with {action = "GetAll", controller = "Region"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller NZwalks.api.Controllers.RegionController (NZwalks.api).
+2025-09-06 17:13:13.309 +02:00 [INF] GetAllRegioin Action method was Invoked
+2025-09-06 17:13:13.313 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[Code], [r].[Name], [r].[RegionImageUrl]
+FROM [regions] AS [r]
+2025-09-06 17:13:13.319 +02:00 [INF] Finished GetAllRegion Action method with data [{"Id":"906cb139-415a-4bbb-a174-1a1faf9fb1f6","Code":"NSN","Name":"NelsoN","RegionImageUrl":"https://images.pexels.com/photos/13918194/pexels-photo-13918194.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"f7248fc3-2585-4efb-8d1d-1c555f4087f6","Code":"AKL","Name":"Auckland","RegionImageUrl":"https://images.pexels.com/photos/5169056/pexels-photo-5169056.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"},{"Id":"14ceba71-4b51-4777-9b17-46602cf66153","Code":"BOP","Name":"Bay Of Plenty","RegionImageUrl":null},{"Id":"6884f7d7-ad1f-4101-8df3-7a6fa7387d81","Code":"NTL","Name":"Northland","RegionImageUrl":null},{"Id":"f077a22e-4248-4bf6-b564-c7cf4e250263","Code":"STL","Name":"Southland","RegionImageUrl":null},{"Id":"cfa06ed2-bf65-4b65-93ed-c9d286ddb0de","Code":"WGN","Name":"Wellington","RegionImageUrl":"https://images.pexels.com/photos/4350631/pexels-photo-4350631.jpeg?auto=compress\u0026cs=tinysrgb\u0026w=1260\u0026h=750\u0026dpr=1"}]
+2025-09-06 17:13:13.323 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[NZwalks.api.Models.DTO.RegionDTO, NZwalks.api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-09-06 17:13:13.325 +02:00 [INF] Executed action NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api) in 16.4551ms
+2025-09-06 17:13:13.327 +02:00 [INF] Executed endpoint 'NZwalks.api.Controllers.RegionController.GetAll (NZwalks.api)'
+2025-09-06 17:13:13.328 +02:00 [INF] Request finished HTTP/1.1 GET https://localhost:7063/api/Region - 200 null application/json; charset=utf-8 28.3861ms
